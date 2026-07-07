@@ -13,5 +13,5 @@ A comprehensive data analytics project focused on the Steam gaming market to hel
 * **Pricing Strategy:** Proved that while the average game price on Steam is $4.78, the average price for **commercially successful** projects is **$10.00**. 
 
 ## 📂 Project Structure
-* `Steam_Project.pbix` — Fully interactive Power BI Dashboard with dark Steam-style UI.
+* `Steam_Project_true.pbix` — Fully interactive Power BI Dashboard with dark Steam-style UI.
 * `steam_analysis_queries.sql` — Advanced SQL scripts containing complex business subqueries.
